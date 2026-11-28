@@ -44,6 +44,7 @@
     obsidian
     rainfrog
     typst
+    zathura
 
     proton-cli.packages.${pkgs.system}.default
   ];
