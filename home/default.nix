@@ -24,6 +24,7 @@
     ".config/ghostty/config".source = ../dotfiles/ghostty/config;
 
     ".config/hypr/hyprland.lua".source = ../dotfiles/hypr/hyprland.lua;
+    ".config/hypr/project-launcher.sh".source = ../dotfiles/hypr/project-launcher.sh;
 
     ".config/fuzzel/fuzzel.ini".source = ../dotfiles/fuzzel/fuzzel.ini;
 
