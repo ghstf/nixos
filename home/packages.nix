@@ -28,6 +28,7 @@
     fzf
     gnupg
     ripgrep
+    unzip
     zoxide
 
     # Wayland
