@@ -19,6 +19,7 @@
     neovim
     tokei
     tree-sitter
+    zola
 
     # Utilities
     bat
