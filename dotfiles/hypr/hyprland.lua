@@ -37,3 +37,19 @@ for i = 1, 5 do
 	hl.bind(mod .. " + " .. i, hl.dsp.focus({ workspace = i }))
 	hl.bind(mod .. " + SHIFT + " .. i, hl.dsp.window.move({ workspace = i }))
 end
+
+hl.bind(
+	"SUPER + M",
+	hl.dsp.window.move({
+		workspace = "special:minimized",
+		follow = false,
+	})
+)
+
+hl.bind("SUPER + SHIFT + M", hl.dsp.workspace.toggle_special("minimized"))
+
+hl.bind("SUPER + CTRL + M", function()
+	hl.dispatch(hl.dsp.window.move({
+		workspace = hl.get_active_workspace(),
+	}))
+end)
