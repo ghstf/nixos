@@ -49,5 +49,7 @@
     zathura
 
     proton-cli.packages.${pkgs.system}.default
+
+    (pkgs.callPackage ./packages/settings-tui.nix {})
   ];
 }
