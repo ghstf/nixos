@@ -43,6 +43,7 @@
     # Applications
     chatgpt
     mpv
+    mudlet
     obsidian
     rainfrog
     typst
