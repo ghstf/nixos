@@ -50,10 +50,14 @@
       withUWSM = true;
     };
 
+    nix-ld = {
+      enable = true;
+      libraries = [ pkgs.ncurses ];
+    };
+
     direnv.enable = true;
     firefox.enable = true;
     fish.enable = true;
-    nix-ld.enable = true;
   };
 
   services.flatpak.enable = true;
