@@ -16,7 +16,9 @@
     git
     jujutsu
     lazygit
+    mise
     neovim
+    radicle-node
     tokei
     tree-sitter
     zola

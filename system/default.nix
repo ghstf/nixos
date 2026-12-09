@@ -19,6 +19,7 @@
   };
 
   nixpkgs.config.allowUnfree = true;
+  nixpkgs.config.permittedInsecurePackages = [ "radicle-node-1.10.3" ];
 
   time.timeZone = "America/Chicago";
   i18n.defaultLocale = "en_US.UTF-8";
@@ -42,6 +43,8 @@
   # ── Desktop ────────────────────────────────────────────
 
   programs = {
+    ssh.startAgent = true;
+
     hyprland = {
       enable = true;
       withUWSM = true;
