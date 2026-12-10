@@ -21,7 +21,6 @@
     radicle-node
     tokei
     tree-sitter
-    zola
 
     # Utilities
     bat
@@ -48,7 +47,6 @@
     mudlet
     obsidian
     rainfrog
-    typst
     zathura
 
     proton-cli.packages.${pkgs.system}.default
