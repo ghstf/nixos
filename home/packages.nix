@@ -14,10 +14,12 @@
     gcc
     gh
     git
+    gnumake
     jujutsu
     lazygit
     mise
     neovim
+    python3
     radicle-node
     tokei
     tree-sitter
