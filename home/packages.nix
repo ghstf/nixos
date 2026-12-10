@@ -19,6 +19,7 @@
     lazygit
     mise
     neovim
+    nodejs
     python3
     radicle-node
     tokei
