@@ -46,6 +46,7 @@
 
     # Applications
     chatgpt
+    discord
     mpv
     mudlet
     obsidian
